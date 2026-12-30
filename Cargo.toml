@@ -13,7 +13,7 @@
 edition = "2024"
 rust-version = "1.100"
 name = "utopia-config-derive"
-version = "0.1.0"
+version = "0.1.1"
 build = false
 publish = true
 autolib = false
@@ -23,11 +23,8 @@ autotests = false
 autobenches = false
 description = "#[derive(Config)] for utopia-config, which re-exports it."
 readme = "README.md"
-license = "BSD-3-Clause"
+license = "MIT"
 repository = "https://github.com/appwrite/appwrite"
-
-[package.metadata.utopia]
-category = "platform"
 
 [lib]
 name = "utopia_config_derive"
